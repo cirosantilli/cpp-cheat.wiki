@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2016-07 https://web.archive.org/web/20160730195925/http://www.e-hdk.com/diary/d201607b.html
 - 2016-06 http://stackoverflow.com/questions/37585803/whats-the-relationship-between-avpacket-in-ffmpeg-and-h-264-nal-uint
 - 2015-09 http://ericjmritz.name/2015/09/12/links-of-the-week-w38-2015/
 - 2014-07 http://blog.csdn.net/juniway/article/details/38171905
