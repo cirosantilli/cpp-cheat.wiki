@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2018-06-21 https://twitter.com/oss_clang/status/1009586951035457536 300 followers
 - 2018-04-28 traffic peak: https://www.ptt.cc/bbs/Soft_Job/M.1524898463.A.BF0.html https://hackaday.io/usedbytes
 - 2016-09 https://www.reddit.com/r/opengl/comments/57672d/opengl_es2_glfw3_and_osx/
 - 2016-09 https://www.quora.com/What-are-some-good-ideas-for-a-C++-mini-project/answer/Adeel-Ahmed-41
